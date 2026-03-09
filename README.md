@@ -5,7 +5,7 @@ This repository contains the Homebrew tap for the **gd-tools toolchain**.
 The tap installs the following binaries:
 
 * `gdt` – development CLI for gd-tools
-* `gd-tools` – production CLI
+* `gd-tools` – production server agent
 * `gd-occ` – helper for Nextcloud occ tasks
 * `gd-wp-cli` – helper for WordPress maintenance
 
