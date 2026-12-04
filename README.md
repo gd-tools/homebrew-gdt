@@ -1,17 +1,12 @@
 # Homebrew Tap for gdt
 
-This repository contains the Homebrew tap for the **gd-tools toolchain**.
+This repository provides the Homebrew tap for **gdt**, the command-line interface of the gd-tools project.
 
-The tap installs the following binaries:
+The entire toolchain is distributed as a single executable:
 
-* `gdt` – development CLI for gd-tools
-* `gd-tools` – production server agent
-* `gd-occ` – helper for Nextcloud occ tasks
-* `gd-wp-cli` – helper for WordPress maintenance
+* `gdt` – command-line interface with embedded `gd-tools` server agent
 
-The binaries are built from the official repository:
-
-https://github.com/gd-tools/gd-tools
+No additional gd-tools binaries need to be installed. The server agent is deployed automatically by `gdt` when required.
 
 ---
 
@@ -43,6 +38,7 @@ brew uninstall gdt
 
 ## Source
 
-Project repository:
+The official gd-tools project repository:
 
 https://github.com/gd-tools/gd-tools
+
