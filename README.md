@@ -1,44 +1,31 @@
 # Homebrew Tap for gdt
 
-This repository provides the Homebrew tap for **gdt**, the command-line interface of the gd-tools project.
+Install the [gd-tools](https://github.com/gd-tools/gd-tools) management CLI
+on macOS or Linux, on amd64 or arm64. Homebrew verifies the SHA-256 digest of
+the published release archive and installs `gdt` with its embedded
+`gd-tools` server agent. The formula installs completions for Bash, Zsh,
+and Fish. When a deployment requires the agent, `gdt` installs it on the
+target server.
 
-The entire toolchain is distributed as a single executable:
+## Install
 
-* `gdt` – command-line interface with embedded `gd-tools` server agent
-
-No additional gd-tools binaries need to be installed. The server agent is deployed automatically by `gdt` when required.
-
----
-
-## Installation
-
-```bash
-brew tap gd-tools/gdt
-brew install gdt
+```sh
+brew install gd-tools/gdt/gdt
+gdt --version
 ```
-
----
 
 ## Upgrade
 
-```bash
+```sh
 brew update
-brew upgrade gdt
+brew upgrade gd-tools/gdt/gdt
 ```
-
----
 
 ## Uninstall
 
-```bash
-brew uninstall gdt
+```sh
+brew uninstall gd-tools/gdt/gdt
 ```
 
----
-
-## Source
-
-The official gd-tools project repository:
-
-https://github.com/gd-tools/gd-tools
-
+The [gd-tools release process](https://github.com/gd-tools/gd-tools/blob/main/docs/releases.md#publish-the-homebrew-formula)
+generates and updates the formula from the published release assets.
