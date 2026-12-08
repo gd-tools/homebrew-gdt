@@ -11,14 +11,13 @@ target server.
 
 ```sh
 brew install gd-tools/gdt/gdt
-gdt --version
 ```
 
 ## Upgrade
 
 ```sh
 brew update
-brew upgrade gd-tools/gdt/gdt
+brew upgrade gdt
 ```
 
 ## Uninstall
@@ -27,5 +26,5 @@ brew upgrade gd-tools/gdt/gdt
 brew uninstall gd-tools/gdt/gdt
 ```
 
-The [gd-tools release process](https://github.com/gd-tools/gd-tools/blob/main/docs/releases.md#publish-the-homebrew-formula)
+The [gd-tools release process](https://github.com/gd-tools/gd-tools/blob/main/docs/releases.md#homebrew-update-and-retry)
 generates and updates the formula from the published release assets.
