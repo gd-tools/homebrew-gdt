@@ -2,28 +2,28 @@
 class Gdt < Formula
   desc "Manage server infrastructure and applications"
   homepage "https://github.com/gd-tools/gd-tools"
-  version "1.1.0"
+  version "1.2.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/gd-tools/gd-tools/releases/download/v1.1.0/gd-tools_1.1.0_darwin_arm64.tar.gz"
-      sha256 "89471d7596a7dde550f3c58f527ec254f7d0f98e70c4b8158ab48a65777f8b5f"
+      url "https://github.com/gd-tools/gd-tools/releases/download/v1.2.0/gd-tools_1.2.0_darwin_arm64.tar.gz"
+      sha256 "a3e5d01576f852c2bf963d03863d0a4da4d5f883b4ec7da14adcdd51f7c40843"
     end
     on_intel do
-      url "https://github.com/gd-tools/gd-tools/releases/download/v1.1.0/gd-tools_1.1.0_darwin_amd64.tar.gz"
-      sha256 "0bd4909a265a79657a6411ea41d10d62d4009b98f1afcb0e4e28eede9621d445"
+      url "https://github.com/gd-tools/gd-tools/releases/download/v1.2.0/gd-tools_1.2.0_darwin_amd64.tar.gz"
+      sha256 "8d22e5a752a1173e160658de66cc075dab00f993f0233c78093e9ebc60ad1f4f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gd-tools/gd-tools/releases/download/v1.1.0/gd-tools_1.1.0_linux_arm64.tar.gz"
-      sha256 "9b172fd9c2167cdbfac8d6dc95001202e4669980fe4d7cf93141f190b3484bde"
+      url "https://github.com/gd-tools/gd-tools/releases/download/v1.2.0/gd-tools_1.2.0_linux_arm64.tar.gz"
+      sha256 "10f12458000648111bb26923098b72aa620379fc912f782b0e48e8670c82634e"
     end
     on_intel do
-      url "https://github.com/gd-tools/gd-tools/releases/download/v1.1.0/gd-tools_1.1.0_linux_amd64.tar.gz"
-      sha256 "9c7a3d33e7ab13265f38de489946d94ac359990f425d3a14f4835e34f0f198b3"
+      url "https://github.com/gd-tools/gd-tools/releases/download/v1.2.0/gd-tools_1.2.0_linux_amd64.tar.gz"
+      sha256 "208f028de07f6f904ff3b6c4816c5803e607f64b6eabd6d847ea6de19adc2dcc"
     end
   end
 
